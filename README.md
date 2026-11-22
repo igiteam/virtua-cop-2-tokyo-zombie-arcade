@@ -1,5 +1,5 @@
-# virtual-cop-2-tokyo-zombie
-## Virtual Cop 2 — Tokyo Zombie
+# virtua-cop-2-tokyo-zombie
+## Virtua Cop 2 — Tokyo Zombie
 Tokyo Zombie, an original arcade rail shooter that plunges you into a vibrant, alternate 1990s Tokyo on the brink of collapse.
 
 ## Github Codespace
