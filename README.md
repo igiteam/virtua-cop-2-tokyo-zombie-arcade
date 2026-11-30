@@ -1,14 +1,14 @@
-# virtua-cop-2-tokyo-zombie
+# virtua-cop-2-tokyo-zombie-arcade
 ## Virtua Cop 2 — Tokyo Zombie
 Tokyo Zombie, an original arcade rail shooter that plunges you into a vibrant, alternate 1990s Tokyo on the brink of collapse.
 
 ## Github Codespace
 
 ## GitHub Treeview
-[https://treegit.macosxjs.com/?url=igiteam/virtua-cop-2-tokyo-zombie](https://treegit.macosxjs.com/?url=igiteam/virtua-cop-2-tokyo-zombie)
+[https://treegit.macosxjs.com/?url=igiteam/virtua-cop-2-tokyo-zombie-arcade](https://treegit.macosxjs.com/?url=igiteam/virtua-cop-2-tokyo-zombie-arcade)
 
 ## GitHub Tree API (Direct JSON)
-[https://api.github.com/repos/igiteam/virtua-cop-2-tokyo-zombie/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/virtua-cop-2-tokyo-zombie/git/trees/main?recursive=1)
+[https://api.github.com/repos/igiteam/virtua-cop-2-tokyo-zombie-arcade/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/virtua-cop-2-tokyo-zombie-arcade/git/trees/main?recursive=1)
 
 
 ![Explorer status badge](https://github.com/jevarg/re-virtua-cop-2/actions/workflows/explorer.yml/badge.svg)
